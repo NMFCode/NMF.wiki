@@ -12,7 +12,7 @@ The most distinguishing features of NMeta are:
 # Deep modeling (classes can instantiate other classes)
 
 To get more details, the following wiki pages contain more details:
-# [[/ModelElement]]
-# [[/MetaElement]]
+# [[ModelElement]]
+# [[MetaElement]]
 
 More documentation, including especially how metamodels are generated to code will be coming soon.
