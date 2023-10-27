@@ -1,8 +1,6 @@
 == .Net Modeling Framework ==
 The .Net Modeling Framework (NMF) is a framework to support model-driven engineering using .NET technologies. It consists of several subprojects that ease various model-driven tasks, such as generating code for model representation, or languages to support model transformation, synchronization and optimization.
 
-'''In the following, we give a brief summary of the NMF subprojects. However, the wiki system of Github is not the best one, thus the documentation is still available on [http://nmf.codeplex.com Codeplex].'''
-
 === Models ===
 The Models project defines the NMeta meta-metamodel and the classes that the generated code for the model representation is based upon. As such, the Models project supports the serialization and deserialization of models to XMI, as well as the resolution or creation of model URIs.
 
